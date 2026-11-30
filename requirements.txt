@@ -9,7 +9,7 @@
 # A live AI draft uses the OpenAI HTTP API over the standard library, so no
 # additional package is required; set OPENAI_API_KEY for the live path.
 
-PyYAML>=6.0.3
+PyYAML>=6.0.4
 
 # The FAIR Monte Carlo simulator (tools/fair_montecarlo.py) samples BetaPERT
 # distributions with numpy + scipy. It exits with an install hint if they are
